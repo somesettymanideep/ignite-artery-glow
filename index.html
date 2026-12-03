@@ -21,6 +21,98 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://ignitevascularcenter.com/#clinic",
+          "name": "Ignite Vascular Center",
+          "url": "https://ignitevascularcenter.com",
+          "telephone": "+91-99661-17292",
+          "medicalSpecialty": "VascularSurgery",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "33-25-33B, Bellapu Sobhanadri St, opp. Brahmanandam, New Giri Puram",
+            "addressLocality": "Vijayawada",
+            "addressRegion": "Andhra Pradesh",
+            "postalCode": "520002",
+            "addressCountry": "IN"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Vijayawada" },
+            { "@type": "Place", "name": "Kasturibaipet, Vijayawada" },
+            { "@type": "Place", "name": "Eluru Road, Vijayawada" },
+            { "@type": "Place", "name": "Suryaraopeta, Vijayawada" }
+          ],
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+              "opens": "09:00",
+              "closes": "20:00"
+            }
+          ],
+          "employee": {
+            "@type": "Physician",
+            "@id": "https://ignitevascularcenter.com/#dr-narasimha-sai",
+            "name": "Dr. G. Narasimha Sai",
+            "medicalSpecialty": "VascularSurgery"
+          }
+        },
+        {
+          "@type": "Physician",
+          "@id": "https://ignitevascularcenter.com/#dr-narasimha-sai",
+          "name": "Dr. G. Narasimha Sai",
+          "medicalSpecialty": "VascularSurgery",
+          "worksFor": {
+            "@id": "https://ignitevascularcenter.com/#clinic"
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What conditions does a vascular surgeon treat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We treat varicose veins, deep vein thrombosis (DVT), peripheral arterial disease (PAD), diabetic foot ulcers, AV Fistula surgeries, aneurysms and critical limb ischemia — using both minimally invasive endovascular and open surgical techniques."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are your treatments minimally invasive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most procedures — laser ablation for varicose veins and angioplasty for blocked arteries — are performed through needle access under local anesthesia, allowing same-day discharge and rapid recovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if I need to see a vascular specialist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leg pain while walking, non-healing wounds, sudden swelling, bulging veins, numbness or discoloration of the feet warrant a vascular evaluation. Early diagnosis prevents serious complications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Best AV fistulas are created by vascular surgeons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Vascular surgeons are uniquely trained in vessel mapping, ultrasound-guided cannulation and long-term fistula surveillance — which is why the best AV fistulas for dialysis access are created by vascular surgeons."
+          }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

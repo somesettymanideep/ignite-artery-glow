@@ -47,38 +47,6 @@ export const Route = createFileRoute("/")({
       { rel: "canonical", href: "https://ignitevascularcenter.com/" },
       { rel: "preload", as: "image", href: homeOgImage, fetchpriority: "high" } as unknown as { rel: string; href: string },
     ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "MedicalBusiness",
-          name: "Ignite Vascular Center",
-          description:
-            "Home to one of the best vascular and endovascular surgeons in Vijayawada, offering advanced treatment for varicose veins, DVT, PAD, diabetic foot and limb salvage.",
-          "@id": "https://ignitevascularcenter.com/#clinic",
-          url: "https://ignitevascularcenter.com/",
-          telephone: "+91 99661 17292",
-          email: "ignitevascularcenter@gmail.com",
-          medicalSpecialty: ["VascularSurgery", "Endovascular Surgery"],
-          address: {
-            "@type": "PostalAddress",
-            streetAddress:
-              "Opp. Brahmanandam Orthopaedic Center, Bellapu Sobhanadri Street, Kasturibai Peta",
-            addressLocality: "Vijayawada",
-            addressRegion: "Andhra Pradesh",
-            postalCode: "520002",
-            addressCountry: "IN",
-          },
-          physician: {
-            "@type": "Physician",
-            name: "Dr. G. Narasimha Sai",
-            medicalSpecialty: "Vascular and Endovascular Surgery",
-            qualifications: "MBBS, DNB (Gen Surg), DrNB (Vascular Surgery) [NIMS]",
-          },
-        }),
-      },
-    ],
   }),
 });
 
