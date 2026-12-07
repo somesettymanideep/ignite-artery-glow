@@ -64,7 +64,7 @@ export const BLOG_POSTS: BlogPost[] = [
       role: "M.B.B.S, M.S (Gen Surgery), DrNB (Vascular Surgery) | Consultant Vascular & Endovascular Surgeon",
       avatar: doctorPortraitImg,
     },
-    publishDate: "September 25, 2026",
+    publishDate: "August 20, 2026",
     readTime: "10 min read",
     tags: ["Vascular Center", "Vijayawada", "Varicose Veins", "AV Fistula", "Endovascular Surgery", "Ignite Vascular Center"],
     sections: [
